@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ISL Translator - Real Recognition</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f0f0f0;
+      text-align: center;
+      padding: 20px;
+    }
+    video {
+      border: 2px solid #333;
+      border-radius: 10px;
+    }
+    #output {
+      margin-top: 20px;
+      font-size: 24px;
+      background: white;
+      padding: 10px;
+      border: 2px solid black;
+      border-radius: 5px;
+      min-height: 40px;
+    }
+    #footer {
+      margin-top: 20px;
+      font-size: 14px;
+      color: gray;
+    }
+  </style>
+</head>
+<body>
+  <h1>ISL Translator - Real Alphabet Recognition</h1>
+  <video id="video" width="640" height="480" autoplay muted></video>
+  <div id="output" contenteditable="true">Translation appears here...</div>
+  <div id="footer">Created by Riverside</div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.min.js"></script>
+  <script src="isl_real.js"></script>
+</body>
+</html>
